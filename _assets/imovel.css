@@ -1,0 +1,30 @@
+/* paginas de imovel no layout da pagina inicial: fundo claro, azul #0B09CC, Bitter + Raleway */
+:root{--gold:#0B09CC;--gold-light:#0B09CC;--cream:#F5F4F1;--stone:#5F6B73;--dark:#33414A;--mid:#33414A;--border:#E3E2DE}
+body{background:#F5F4F1;color:#33414A;font-family:Raleway,sans-serif;font-weight:400;font-variant-numeric:lining-nums}
+.topbar{background:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;height:80px;padding:0 max(16px,calc((100% - 1056px)/2))}
+.topbar .marca{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;letter-spacing:.06em;color:#0B09CC;text-decoration:none}
+.topbar .marca img{height:36px}.topbar small{font-size:10px;letter-spacing:.3em}
+.topbar .btn{background:#0B09CC;color:#fff;padding:11px 20px;border-radius:3px;font-weight:700;font-size:14px;text-decoration:none}
+.hero{--h:clamp(300px,52vw,600px);display:block;height:auto;min-height:0;overflow:visible}
+.hero-slides{position:relative;height:var(--h);overflow:hidden}
+.hero-overlay{display:none}
+.hero-content{max-width:900px;margin:0 auto;padding:48px 24px 40px;text-align:center}
+.hero-eyebrow{color:#0B09CC;font-weight:700;font-size:13px;letter-spacing:.04em}
+.hero-title,.hero-title em{font-family:Bitter,serif;font-style:normal;font-weight:400;color:#33414A}
+.hero-title{font-size:clamp(28px,3.4vw,40px);line-height:1.25;margin-bottom:16px}.hero-title em{color:#0B09CC}
+.hero-price{font-family:Raleway,sans-serif;font-weight:700;font-size:22px;color:#33414A}
+.hero-indicators{top:calc(var(--h) - 24px);bottom:auto;right:24px}
+.dot{background:rgba(255,255,255,.6)}.dot.active{background:#0B09CC}
+.hero::after{top:var(--h);left:2.5vw;transform:translateY(calc(-100% - 16px));width:clamp(160px,28vw,400px);background-position:left bottom}
+.specs-bar{background:#fff;justify-content:safe center}.spec-item{border-right-color:#E3E2DE}
+.spec-icon{stroke:#0B09CC;opacity:1}.spec-label{color:#5F6B73}
+.spec-value,.description-text,.cta-heading,.corretor-name,.footer-gold{font-family:Bitter,serif}
+.spec-value{color:#33414A;font-size:16px}.description-text{font-size:18px;line-height:1.8}
+.cta-heading em{font-style:normal;color:#0B09CC}
+.tag{background:#fff;border:0;border-radius:3px}
+.btn-whatsapp,.btn-whatsapp:hover{background:#0B09CC;color:#fff;border-radius:3px;font-weight:700}
+.btn-tel{border-radius:3px;background:#fff}
+.corretor-avatar{background:#0B09CC;color:#fff}
+footer{background:#fff}.footer-note{color:#7A848B}.footer-gold{color:#33414A;letter-spacing:0;font-size:14px}
+@media(max-width:768px){.hero-content{padding:32px 16px}.specs-bar{justify-content:flex-start}}
+.insta{display:inline-flex;align-items:center;gap:8px;color:#0B09CC;font-weight:700;font-size:14px;text-decoration:none}.acoes{display:flex;align-items:center;gap:20px}@media(max-width:600px){.acoes{gap:14px}.acoes .insta span{display:none}}.insta-rodape{padding:20px 16px;text-align:center;background:#fff}
