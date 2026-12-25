@@ -102,9 +102,8 @@
     <img src="abertura/c01.webp" alt="Praça do condomínio" class="active">
     <img src="abertura/c09.webp" alt="Rua interna do condomínio">
     <img src="abertura/001.webp" alt="Sala de estar">
-    <img src="abertura/011.webp" alt="Suíte">
     <img src="abertura/c06.webp" alt="Rua arborizada">
-  </div>
+    </div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <p class="hero-eyebrow">Casa em condomínio · Vila São Francisco · São Paulo/SP</p>
@@ -116,8 +115,7 @@
     <div class="dot" onclick="goTo(1)"></div>
     <div class="dot" onclick="goTo(2)"></div>
     <div class="dot" onclick="goTo(3)"></div>
-    <div class="dot" onclick="goTo(4)"></div>
-  </div>
+      </div>
 </section>
 
 <div class="specs-bar">
@@ -171,10 +169,10 @@
   <div class="gallery-grid">
     <img class="featured" src="fotos/c01.webp" alt="Praça do condomínio" onclick="openLightbox(0)">
     <img src="fotos/c09.webp" alt="Rua interna do condomínio" onclick="openLightbox(2)">
-    <img src="fotos/001.webp" alt="Sala de estar" onclick="openLightbox(11)">
-    <img src="fotos/011.webp" alt="Suíte" onclick="openLightbox(15)">
+    <img src="fotos/001.webp" alt="Sala de estar" onclick="openLightbox(10)">
     <img src="fotos/c06.webp" alt="Rua arborizada" onclick="openLightbox(5)">
-  </div>
+    <img src="fotos/c02.webp" onclick="openLightbox(1)">
+    </div>
 </div>
 
 <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
@@ -199,17 +197,9 @@
     <img src="fotos/c07.webp" onclick="openLightbox(7)">
     <img src="fotos/c08.webp" onclick="openLightbox(8)">
     <img src="fotos/c11.webp" onclick="openLightbox(9)">
-    <img src="fotos/c10.webp" onclick="openLightbox(10)">
-    <img src="fotos/001.webp" onclick="openLightbox(11)">
-    <img src="fotos/002.webp" onclick="openLightbox(12)">
-    <img src="fotos/005.webp" onclick="openLightbox(13)">
-    <img src="fotos/006.webp" onclick="openLightbox(14)">
-    <img src="fotos/011.webp" onclick="openLightbox(15)">
-    <img src="fotos/013.webp" onclick="openLightbox(16)">
-    <img src="fotos/010.webp" onclick="openLightbox(17)">
-    <img src="fotos/019.webp" onclick="openLightbox(18)">
-    <img src="fotos/018.webp" onclick="openLightbox(19)">
-  </div>
+    <img src="fotos/001.webp" onclick="openLightbox(10)">
+    <img src="fotos/002.webp" onclick="openLightbox(11)">
+    </div>
 </div>
 
 <div class="map-section">
@@ -261,10 +251,18 @@
   timer = setInterval(() => goTo(current + 1), 5000);
 
   const allSrcs = [
-    'fotos/c01.webp','fotos/c02.webp','fotos/c09.webp','fotos/020.webp','fotos/c04.webp',
-    'fotos/c06.webp','fotos/c05.webp','fotos/c07.webp','fotos/c08.webp','fotos/c11.webp',
-    'fotos/c10.webp','fotos/001.webp','fotos/002.webp','fotos/005.webp','fotos/006.webp',
-    'fotos/011.webp','fotos/013.webp','fotos/010.webp','fotos/019.webp','fotos/018.webp'
+    'fotos/c01.webp',
+    'fotos/c02.webp',
+    'fotos/c09.webp',
+    'fotos/020.webp',
+    'fotos/c04.webp',
+    'fotos/c06.webp',
+    'fotos/c05.webp',
+    'fotos/c07.webp',
+    'fotos/c08.webp',
+    'fotos/c11.webp',
+    'fotos/001.webp',
+    'fotos/002.webp'
   ];
   let lbIndex = 0;
   function openLightbox(i) { lbIndex = i; document.getElementById('lb-img').src = allSrcs[i]; document.getElementById('lightbox').classList.add('open'); }

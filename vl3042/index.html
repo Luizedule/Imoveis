@@ -104,7 +104,7 @@
     <img src="abertura/08.webp" alt="Cozinha">
     <img src="abertura/20.webp" alt="Piscina do condomínio">
     <img src="abertura/23.webp" alt="Rua interna do condomínio">
-  </div>
+    </div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <p class="hero-eyebrow">Casa em condomínio · Vila São Francisco · São Paulo/SP</p>
@@ -117,7 +117,7 @@
     <div class="dot" onclick="goTo(2)"></div>
     <div class="dot" onclick="goTo(3)"></div>
     <div class="dot" onclick="goTo(4)"></div>
-  </div>
+      </div>
 </section>
 
 <div class="specs-bar">
@@ -171,10 +171,10 @@
   <div class="gallery-grid">
     <img class="featured" src="fotos/01.webp" alt="Fachada com vagas cobertas" onclick="openLightbox(0)">
     <img src="fotos/04.webp" alt="Sala de jantar" onclick="openLightbox(3)">
-    <img src="fotos/08.webp" alt="Cozinha" onclick="openLightbox(7)">
-    <img src="fotos/20.webp" alt="Piscina do condomínio" onclick="openLightbox(19)">
-    <img src="fotos/23.webp" alt="Rua interna do condomínio" onclick="openLightbox(22)">
-  </div>
+    <img src="fotos/08.webp" alt="Cozinha" onclick="openLightbox(5)">
+    <img src="fotos/20.webp" alt="Piscina do condomínio" onclick="openLightbox(14)">
+    <img src="fotos/23.webp" alt="Rua interna do condomínio" onclick="openLightbox(17)">
+    </div>
 </div>
 
 <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
@@ -194,27 +194,22 @@
     <img src="fotos/03.webp" alt="Sala com painel de madeira" onclick="openLightbox(2)">
     <img src="fotos/04.webp" alt="Sala de jantar" onclick="openLightbox(3)">
     <img src="fotos/05.webp" alt="Área gourmet coberta" onclick="openLightbox(4)">
-    <img src="fotos/06.webp" alt="Quintal visto da sala" onclick="openLightbox(5)">
-    <img src="fotos/07.webp" alt="Quintal e área gourmet" onclick="openLightbox(6)">
-    <img src="fotos/08.webp" alt="Cozinha" onclick="openLightbox(7)">
-    <img src="fotos/09.webp" alt="Cozinha com bancada em U" onclick="openLightbox(8)">
-    <img src="fotos/10.webp" alt="Cozinha com armários e bancada em granito" onclick="openLightbox(9)">
-    <img src="fotos/11.webp" alt="Cozinha com coifa e fogão embutido" onclick="openLightbox(10)">
-    <img src="fotos/12.webp" alt="Cozinha e acesso à sala" onclick="openLightbox(11)">
-    <img src="fotos/13.webp" alt="Banheiro da suíte" onclick="openLightbox(12)">
-    <img src="fotos/14.webp" alt="Banheiro" onclick="openLightbox(13)">
-    <img src="fotos/15.webp" alt="Armários e lavabo" onclick="openLightbox(14)">
-    <img src="fotos/16.webp" alt="Banheiro" onclick="openLightbox(15)">
-    <img src="fotos/17.webp" alt="Dormitório" onclick="openLightbox(16)">
-    <img src="fotos/18.webp" alt="Closet" onclick="openLightbox(17)">
-    <img src="fotos/19.webp" alt="Vista do pavimento superior" onclick="openLightbox(18)">
-    <img src="fotos/20.webp" alt="Piscina do condomínio" onclick="openLightbox(19)">
-    <img src="fotos/21.webp" alt="Pergolado com bancos" onclick="openLightbox(20)">
-    <img src="fotos/22.webp" alt="Playground" onclick="openLightbox(21)">
-    <img src="fotos/23.webp" alt="Rua interna do condomínio" onclick="openLightbox(22)">
-    <img src="fotos/24.webp" alt="Escadaria e jardim" onclick="openLightbox(23)">
-    <img src="fotos/25.webp" alt="Quadra" onclick="openLightbox(24)">
-  </div>
+    <img src="fotos/08.webp" alt="Cozinha" onclick="openLightbox(5)">
+    <img src="fotos/09.webp" alt="Cozinha com bancada em U" onclick="openLightbox(6)">
+    <img src="fotos/13.webp" alt="Banheiro da suíte" onclick="openLightbox(7)">
+    <img src="fotos/14.webp" alt="Banheiro" onclick="openLightbox(8)">
+    <img src="fotos/15.webp" alt="Armários e lavabo" onclick="openLightbox(9)">
+    <img src="fotos/16.webp" alt="Banheiro" onclick="openLightbox(10)">
+    <img src="fotos/17.webp" alt="Dormitório" onclick="openLightbox(11)">
+    <img src="fotos/18.webp" alt="Closet" onclick="openLightbox(12)">
+    <img src="fotos/19.webp" alt="Vista do pavimento superior" onclick="openLightbox(13)">
+    <img src="fotos/20.webp" alt="Piscina do condomínio" onclick="openLightbox(14)">
+    <img src="fotos/21.webp" alt="Pergolado com bancos" onclick="openLightbox(15)">
+    <img src="fotos/22.webp" alt="Playground" onclick="openLightbox(16)">
+    <img src="fotos/23.webp" alt="Rua interna do condomínio" onclick="openLightbox(17)">
+    <img src="fotos/24.webp" alt="Escadaria e jardim" onclick="openLightbox(18)">
+    <img src="fotos/25.webp" alt="Quadra" onclick="openLightbox(19)">
+    </div>
 </div>
 
 <div class="map-section">
@@ -266,7 +261,26 @@
   timer = setInterval(() => goTo(current + 1), 5000);
 
   const allSrcs = [
-    'fotos/01.webp','fotos/02.webp','fotos/03.webp','fotos/04.webp','fotos/05.webp','fotos/06.webp','fotos/07.webp','fotos/08.webp','fotos/09.webp','fotos/10.webp','fotos/11.webp','fotos/12.webp','fotos/13.webp','fotos/14.webp','fotos/15.webp','fotos/16.webp','fotos/17.webp','fotos/18.webp','fotos/19.webp','fotos/20.webp','fotos/21.webp','fotos/22.webp','fotos/23.webp','fotos/24.webp','fotos/25.webp'
+    'fotos/01.webp',
+    'fotos/02.webp',
+    'fotos/03.webp',
+    'fotos/04.webp',
+    'fotos/05.webp',
+    'fotos/08.webp',
+    'fotos/09.webp',
+    'fotos/13.webp',
+    'fotos/14.webp',
+    'fotos/15.webp',
+    'fotos/16.webp',
+    'fotos/17.webp',
+    'fotos/18.webp',
+    'fotos/19.webp',
+    'fotos/20.webp',
+    'fotos/21.webp',
+    'fotos/22.webp',
+    'fotos/23.webp',
+    'fotos/24.webp',
+    'fotos/25.webp'
   ];
   let lbIndex = 0;
   function openLightbox(i) { lbIndex = i; document.getElementById('lb-img').src = allSrcs[i]; document.getElementById('lightbox').classList.add('open'); }
